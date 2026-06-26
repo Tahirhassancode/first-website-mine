@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUML Interface</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+        }
+
+        .hero {
+            width: 100%;
+            height: 662px;
+            position: relative;
+            background-image: url("https://tse3.mm.bing.net/th/id/OIP.9ckfAbcPDoFuoyVz0d8gLgHaD8?rs=1&pid=ImgDetMain&o=7&rm=3");
+            background-size: cover;
+            background-position: center top;
+        }
+
+        .welcome-area {
+            position: absolute;
+            top: 212px;
+            left: 0;
+            width: 100%;
+            height: 180px;
+            background: rgba(0, 0, 0, 0.18);
+            color: white;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .welcome-area h2 {
+            font-size: 32px;
+            font-weight: 400;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .welcome-area h1 {
+            font-size: 80px;
+            font-weight: 300;
+            line-height: 1;
+            letter-spacing: 2px;
+        }
+
+        .arrow {
+            position: absolute;
+            top: 289px;
+            width: 24px;
+            height: 28px;
+            border: 1px solid rgba(255, 255, 255, 0.75);
+        }
+
+        .arrow-left {
+            left: 132px;
+        }
+
+        .arrow-right {
+            right: 132px;
+        }
+
+        .dots {
+            position: absolute;
+            bottom: 158px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+        }
+
+        .dot {
+            width: 16px;
+            height: 16px;
+            display: inline-block;
+            border: 1px solid #ffffff;
+            border-radius: 50%;
+            margin: 0 2px;
+        }
+
+        .dot.active {
+            background: #ffffff;
+        }
+
+        .portal-boxes {
+            position: absolute;
+            left: 50%;
+            bottom: -91px;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 21px;
+        }
+
+        .portal {
+            width: 194px;
+            height: 181px;
+            background: #0873dc;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .portal-icon {
+            height: 106px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .portal-icon i {
+            font-size: 48px;
+            color: #ffffff;
+            filter: drop-shadow(3px 5px 3px rgba(0, 0, 0, 0.35));
+        }
+
+        .portal-text {
+            height: 75px;
+            background: #034f9b;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 19px;
+            font-weight: 500;
+            line-height: 1.1;
+            padding: 0 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <div class="arrow arrow-left"></div>
+        <div class="arrow arrow-right"></div>
+
+        <div class="welcome-area">
+            <h2>WELCOME TO</h2>
+            <h1>NUML</h1>
+        </div>
+
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+        <div class="portal-boxes">
+
+            <div class="portal">
+                <div class="portal-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <div class="portal-text">STUDENT PORTAL</div>
+            </div>
+
+            <div class="portal">
+                <div class="portal-icon">
+                    <i class="fa-regular fa-id-badge"></i>
+                </div>
+                <div class="portal-text">FACULTY PORTAL</div>
+            </div>
+
+            <div class="portal">
+                <div class="portal-icon">
+                    <i class="fa-solid fa-child-reaching"></i>
+                </div>
+                <div class="portal-text">EMPLOYEE PORTAL</div>
+            </div>
+
+            <div class="portal">
+                <div class="portal-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="portal-text">ALUMNI PORTAL</div>
+            </div>
+
+            <div class="portal">
+                <div class="portal-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <div class="portal-text">CAREER PORTAL</div>
+            </div>
+
+            <div class="portal">
+                <div class="portal-icon">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+                <div class="portal-text">ONLINE<br>ADMISSIONS</div>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
